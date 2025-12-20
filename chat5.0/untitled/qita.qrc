@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>qita/chushi.png</file>
+        <file>qita/guke.png</file>
+        <file>qita/logo.png</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,37 @@
+[
+  {
+    "name": "宫保鸡丁",
+    "price": 38.0,
+    "imagePath": ":/new/prefix1/tupian/gongbaojiding.png"
+  },
+  {
+    "name": "麻婆豆腐",
+    "price": 28.0,
+    "imagePath": ":/new/prefix1/tupian/mapodoufu.png"
+  },
+  {
+    "name": "水煮鱼",
+    "price": 48.0,
+    "imagePath": ":/new/prefix1/tupian/shuizhuyv.png"
+  },
+  {
+    "name": "红烧鱼",
+    "price": 42.0,
+    "imagePath": ":/new/prefix1/tupian/hongshoayv.png"
+  },
+  {
+    "name": "鱼香肉丝",
+    "price": 35.0,
+    "imagePath": ":/new/prefix1/tupian/yvxiangrousi.png"
+  },
+  {
+    "name": "可乐",
+    "price": 3.0,
+    "imagePath": ":/new/prefix1/tupian/kele.png"
+  },
+  {
+    "name": "扬州炒饭",
+    "price": 35.0,
+    "imagePath": ":/new/prefix1/tupian/yangzhouchaofan.png"
+  }
+]
